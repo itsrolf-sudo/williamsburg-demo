@@ -1,0 +1,47 @@
+Original scene construction
+Reference composition, mural subject and lighting direction follow the Williamsburg image supplied with the project brief. The mural material, seven architectural façades, western sky plate and botanical leaf atlas are generated image assets. The road layout, façade geometry, stairs, bridge, lighting, authored placements, lettering, hydrants and ornamental streetlights were created for this environment.
+
+Poly Haven scans, CC0
+The following assets contributed to the cooked materials and geometry. Sources were resized, simplified, retinted, atlased or compressed for real-time rendering.
+
+Kloppenheim 06 Pure Sky    https://polyhaven.com/a/kloppenheim_06_puresky
+Asphalt 04               https://polyhaven.com/a/asphalt_04
+Asphalt 02               https://polyhaven.com/a/asphalt_02
+Brick Wall 001           https://polyhaven.com/a/brick_wall_001
+Concrete Floor 01        https://polyhaven.com/a/concrete_floor_01
+Worn Concrete Floor      https://polyhaven.com/a/worn_concrete_floor
+Rusty Metal 02           https://polyhaven.com/a/rusty_metal_02
+Tree Small 02            https://polyhaven.com/a/tree_small_02
+Island Tree 02           https://polyhaven.com/a/island_tree_02
+Grass Medium 02          https://polyhaven.com/a/grass_medium_02
+Water Manhole Cover      https://polyhaven.com/a/water_manhole_cover
+Utility Box 02           https://polyhaven.com/a/utility_box_02
+Trashbag                 https://polyhaven.com/a/trashbag
+
+Shrub 02                 https://polyhaven.com/a/shrub_02
+Nettle Plant             https://polyhaven.com/a/nettle_plant
+Weed Plant 02            https://polyhaven.com/a/weed_plant_02
+Grass Medium 01          https://polyhaven.com/a/grass_medium_01
+
+Poly Haven license       https://polyhaven.com/license
+
+The shop and printing works elevations and the late-autumn sky are generated photographic texture plates. The NYC-style expanded-metal baskets, their finish artwork, street blades, café board and shop frontage geometry were created for this environment.
+
+The understory shoot atlas, botanical leaf specimen sheet, industrial loft masonry sheet, western cloud plate and concrete flag texture are original generated artwork. The scene uses derived concrete normal and roughness maps, hand-built plant clusters, and modeled cast-iron light fixtures.
+
+Runtime components
+Three.js r174, MIT license. Includes its cascaded shadow, texture and geometry loaders.
+https://github.com/mrdoob/three.js
+
+Draco decoder, Copyright Google LLC. Apache License 2.0.
+https://github.com/google/draco
+
+Basis Universal transcoder, Copyright Binomial LLC. Apache License 2.0.
+https://github.com/BinomialLLC/basis_universal
+
+Meshoptimizer, MIT license, was used in the asset production pipeline.
+https://github.com/zeux/meshoptimizer
+
+The collection boxes and wood-slat benches use original modeled geometry and a generated photographic finish atlas with derived material maps.
+
+The December sunset revision uses an original generated cloud plate projected into the sky radiance environment. Masonry relief and roughness are derived from the Poly Haven brick_wall_08 scan. The service hardware, glazed displays, folded packaging and curbside effects were created for this scene.
